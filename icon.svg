@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <path fill="#FFD60A" d="M0 0h512v512H0z"/>
+  <g fill="#17122B" transform="rotate(-20 256 256)">
+    <path d="M96 238h320v36H96z"/>
+    <path d="M128 150h38l14 14v198h-38l-14-14zM332 150h38l14 14v198h-38l-14-14z"/>
+    <path d="M84 188h24l10 10v126H94l-10-10zM394 188h24l10 10v126h-24l-10-10z"/>
+  </g>
+</svg>
